@@ -1,0 +1,53 @@
+publiccodeYmlVersion: "0.8"
+name: Major Version Tag GitHub Action
+url: https://github.com/minvws/action-major-version-tag
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Major Version Tag GitHub Action
+    shortDescription: >-
+      GitHub Action that creates or updates the major version tag (such as v1)
+      when a release tag is pushed.
+    longDescription: |
+      Major Version Tag is a reusable GitHub Action that keeps a repository's
+      major version tag up to date. When triggered for a new tag such as
+      v1.2.3, it creates or updates the v1 tag to point to that release. The
+      primary use case is repositories that publish GitHub Actions, so that
+      users can reference the latest release of a major version, in line with
+      GitHub's action versioning recommendations.
+    documentation: https://github.com/minvws/action-major-version-tag#readme
+    features:
+      - Creates or updates the major version tag for a release tag
+      - Follows the GitHub action versioning recommendations
+      - Exits early when not triggered for a tag
+      - No configuration needed
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
